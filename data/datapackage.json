@@ -1,0 +1,85 @@
+{
+  "name": "turkey-travel-places",
+  "title": "Turkey travel places",
+  "description": "Cities, towns, ancient sites, museums and natural sights in Turkey that travellers visit, with coordinates, region, Wikidata id and a page describing each one.",
+  "version": "1.0.0",
+  "homepage": "https://www.smallvoyage.com/open-data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Small Voyage",
+      "path": "https://www.smallvoyage.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "places",
+      "path": "turkey-travel-places.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "A stable identifier: the place's slug on smallvoyage.com."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The place's English name, as used on smallvoyage.com."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "city, town, ancient_site, museum, natural or other."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "The geographical region of Turkey it lies in, if known."
+          },
+          {
+            "name": "within",
+            "type": "string",
+            "description": "The place it is part of (a city, a site), if any."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "WGS 84 latitude in decimal degrees; empty for a long trail."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "WGS 84 longitude in decimal degrees; empty for a long trail."
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "The verified Wikidata item id (Q…), if there is one."
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "The place's page on smallvoyage.com."
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "name": "places-json",
+      "path": "turkey-travel-places.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
