@@ -53,6 +53,21 @@ def main():
             problems.append(f"{pid}: bad Wikidata id {row['wikidata']!r}")
         if row["url"] != f"https://www.smallvoyage.com/destination/{pid}/":
             problems.append(f"{pid}: unexpected url {row['url']}")
+        # Version 2: the visitor columns come from muze.gov.tr, with a date.
+        if row.get("official_page"):
+            if not row["official_page"].startswith("https://muze.gov.tr/muze-detay?SectionId="):
+                problems.append(f"{pid}: official_page is not a muze.gov.tr page")
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row.get("checked", "")):
+                problems.append(f"{pid}: visitor columns without a checked date")
+            for col in ("opening_time", "closing_time", "last_entry"):
+                if row[col] and not re.fullmatch(r"\d{2}:\d{2}", row[col]):
+                    problems.append(f"{pid}: {col} is not HH:MM")
+            if row["fee_eur"] and row["free_entry"] == "true":
+                problems.append(f"{pid}: both a fee and free entry")
+            if row["fee_eur"] and not 0 < float(row["fee_eur"]) < 200:
+                problems.append(f"{pid}: fee {row['fee_eur']} looks wrong")
+        elif any(row.get(col) for col in ("fee_eur", "opening_time", "checked")):
+            problems.append(f"{pid}: visitor columns without an official_page")
     for problem in problems:
         print(problem)
     print(f"{len(rows)} places, {len(problems)} problems")

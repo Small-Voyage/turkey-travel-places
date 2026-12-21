@@ -4,7 +4,9 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 An open dataset of places to visit in Turkey: cities, towns, ancient sites, museums and natural sights, with their
-English name, type, region, coordinates, verified Wikidata id and a page describing each one.
+English name, type, region, coordinates, verified Wikidata id and a page describing each one. For the museums and
+ancient sites run by the Ministry of Culture and Tourism it also gives the entry fee, opening hours, MüzeKart and
+MuseumPass Türkiye, copied from the Ministry's own site [muze.gov.tr](https://muze.gov.tr) with the date checked.
 
 Built and used in production at [Small Voyage](https://www.smallvoyage.com), which runs small-group tours of Turkey.
 The dataset is described at **[smallvoyage.com/open-data/](https://www.smallvoyage.com/open-data/)**.
@@ -13,9 +15,10 @@ The dataset is described at **[smallvoyage.com/open-data/](https://www.smallvoya
 |---|---|
 | Places | 145 |
 | With a verified Wikidata id | 52 |
+| With visitor facts from muze.gov.tr | 50 (checked 2026-12-21) |
 | Formats | CSV, JSON, [Frictionless Data Package](https://datapackage.org) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Version | 1.0.0 (December 2026) |
+| Version | 2.0.0 (December 2026) |
 
 ## Files
 
@@ -40,6 +43,19 @@ The files here are dated releases. The current data, always in step with the web
 | `latitude`, `longitude` | WGS 84, decimal degrees. Empty for a long-distance trail, which has no single point. |
 | `wikidata` | The Wikidata item id (`Q…`), only where it has been verified. |
 | `url` | The place's page on smallvoyage.com. |
+| `fee_eur` | The ticket for a foreign visitor in euros, as muze.gov.tr lists it. Empty when free or not listed. |
+| `free_entry` | `true` when muze.gov.tr lists entry as free. |
+| `opening_time`, `closing_time`, `last_entry` | Local times (`HH:MM`) on muze.gov.tr on the date checked; `last_entry` is when the ticket office closes. Hours change between summer and winter. |
+| `closed_days` | The closed days as the Ministry gives them, e.g. `Open every day`. |
+| `muzekart` | `true` when the Ministry says MüzeKart (the museum card for Turkish citizens) is valid. |
+| `museum_pass` | `true` when the place is on the official list of MuseumPass Türkiye. |
+| `open_when_checked` | Whether the Ministry listed the place as open on the date checked. |
+| `status_note_tr` | The Ministry's own status line, in Turkish, word for word (temporary closures, shared tickets). |
+| `official_page` | The place's page on muze.gov.tr: the source of the visitor columns. |
+| `checked` | The date the visitor columns were copied from muze.gov.tr (`YYYY-MM-DD`). |
+
+The visitor columns are empty for places the Ministry does not run: mosques, bazaars, squares, the National Palaces
+(Topkapı, Dolmabahçe) and the Basilica Cistern.
 
 ## Example
 
@@ -51,6 +67,7 @@ with urllib.request.urlopen(url) as response:
     rows = list(csv.DictReader(response.read().decode("utf-8").splitlines()))
 
 sites = [row["name"] for row in rows if row["type"] == "ancient_site" and row["region"] == "Aegean Region"]
+cheapest = sorted((float(row["fee_eur"]), row["name"]) for row in rows if row["fee_eur"])[:5]
 ```
 
 ## Where the data comes from
@@ -61,11 +78,15 @@ sites = [row["name"] for row in rows if row["type"] == "ancient_site" and row["r
   were read and matched to the place. Where the search returned two candidates, or none that clearly fitted, the
   column is empty rather than holding a guess.
 
-## Not in this version
+- **Entry fees, hours, MüzeKart and MuseumPass** come only from the place's page on muze.gov.tr and from the official
+  MuseumPass Türkiye list there. Nothing is filled in from elsewhere: where the Ministry's page gives no price, the fee
+  column stays empty.
 
-Entry fees and opening hours. Museum and site fees in Turkey change every year and opening hours change with the
-season, so an unchecked figure goes stale within months. A later version will add them for state museums and ancient
-sites, each checked against the official source and marked with the date it was checked.
+## Keeping it current
+
+Fees in Turkey change every year (usually in January) and opening hours change between the summer and winter
+seasons. Every row is checked again against muze.gov.tr at least once a year and at each change of season, and a new
+release is cut. Before you travel, confirm on the `official_page` of the row.
 
 ## Licence and credit
 
