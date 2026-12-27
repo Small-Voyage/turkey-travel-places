@@ -8,7 +8,7 @@ card's header). Both are made from README.md and data/, so the copies cannot
 drift from the release. It uploads nothing; the commands are:
 
     kaggle datasets create -p build/kaggle --public        # the first time
-    kaggle datasets version -p build/kaggle -m "2.0.2"     # after that
+    kaggle datasets version -p build/kaggle -m "2.0.3"     # after that
     hf upload OWNER/turkey-travel-places build/huggingface . --repo-type dataset
 
 Standard library only.
@@ -59,6 +59,8 @@ def write_kaggle(folder, owner, readme, package):
     text = re.sub(r"^# .*\n", "", readme, count=1)
     text = re.sub(r"^\[!\[.*\n", "", text, flags=re.M).strip()
     text = re.sub(r"\]\((?!https?://|mailto:|#)([^)]+)\)", rf"]({REPO}/blob/main/\1)", text)
+    # Kaggle takes <https://…> for an HTML tag and drops everything after it.
+    text = re.sub(r"<(https?://[^>\s]+)>", r"[\1](\1)", text)
     resource = package["resources"][0]
     fields = [
         {
