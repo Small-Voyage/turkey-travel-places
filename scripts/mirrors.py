@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "turkey-travel-places"
 REPO = f"https://github.com/Small-Voyage/{NAME}"
-SUBTITLE = "145 sights with coordinates, Wikidata ids, entry fees and opening hours"
+SUBTITLE = "145 places with coordinates, Wikidata ids, entry fees and opening hours"
 KAGGLE_TYPES = {"date": "datetime", "time": "string", "integer": "number"}
 
 CARD = """---
@@ -74,7 +74,7 @@ def write_kaggle(folder, owner, readme, package):
         "description": text,
         "id": f"{owner}/{NAME}",
         "licenses": [{"name": "CC-BY-4.0"}],
-        "keywords": ["travel", "geography", "museums", "turkey"],
+        "keywords": ["travel", "geography", "museums"],
         "resources": [
             {"path": f"{NAME}.csv", "description": "One row per place.", "schema": {"fields": fields}},
             {
