@@ -22,7 +22,7 @@ blue-mosque,Blue Mosque,other,Marmara Region,Istanbul,41.0054,28.9768,Q80541,htt
 bodrum,Bodrum,city,Aegean Region,,37.0344,27.4305,,https://www.smallvoyage.com/destination/bodrum/,,,,,,,,,,,,
 bosphorus-strait,Bosphorus Strait,natural,Marmara Region,Istanbul,41.0467,29.0353,Q35958,https://www.smallvoyage.com/destination/bosphorus-strait/,,,,,,,,,,,,
 bursa,Bursa,city,Marmara Region,,40.182573,29.067504,,https://www.smallvoyage.com/destination/bursa/,,,,,,,,,,,,
-butterfly-valley-fethiye,Butterfly Valley,natural,Aegean Region,Fethiye,36.528,29.096,,https://www.smallvoyage.com/destination/butterfly-valley-fethiye/,,,,,,,,,,,,
+butterfly-valley-fethiye,Butterfly Valley,natural,Aegean Region,Fethiye,36.4968,29.1273,,https://www.smallvoyage.com/destination/butterfly-valley-fethiye/,,,,,,,,,,,,
 canakkale,Çanakkale,city,Marmara Region,,40.146271,26.402889,Q199712,https://www.smallvoyage.com/destination/canakkale/,,,,,,,,,,,,
 cappadocia,Cappadocia,natural,Central Anatolia,,38.6431,34.8286,Q217265,https://www.smallvoyage.com/destination/cappadocia/,,,,,,,,,,,,
 catalhoyuk,Çatalhöyük,ancient_site,Central Anatolia,Konya,37.6669,32.8281,,https://www.smallvoyage.com/destination/catalhoyuk/,5,false,09:00,17:00,16:40,Open every day,true,true,true,Açık -T.C. Vatandaşları için MüzeKart Geçerlidir.  NOT: KUZEY KORUGAN BÖLÜMÜ GEÇİCİ SÜRE İLE ZİYARETE KAPALIDIR.,https://muze.gov.tr/muze-detay?SectionId=KCO01&DistId=MRK,2026-12-21
@@ -50,14 +50,14 @@ gallipoli-peninsula,Gallipoli Peninsula,natural,Marmara Region,,40.233,26.283,Q1
 gaziantep,Gaziantep,city,Southeastern Anatolia,,37.0662,37.3833,Q93338,https://www.smallvoyage.com/destination/gaziantep/,,,,,,,,,,,,
 gobekli-tepe,Göbekli Tepe,ancient_site,Southeastern Anatolia,Şanlıurfa,37.2244,38.9228,Q214944,https://www.smallvoyage.com/destination/gobekli-tepe/,20,false,08:30,17:30,17:00,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=SGT01&DistId=SGT,2026-12-21
 goreme,Göreme,town,Central Anatolia,Cappadocia,38.6431,34.8289,Q6710593,https://www.smallvoyage.com/destination/goreme/,,,,,,,,,,,,
-goreme-open-air-museum,Göreme Open-Air Museum,museum,Central Anatolia,Cappadocia,38.6431,34.8289,,https://www.smallvoyage.com/destination/goreme-open-air-museum/,20,false,08:00,17:00,16:15,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık T.C. Kimlik numarasına sahip MüzeKart sahipleri geçiş haklarına ek olarak 200 TL bedel ile gece müzeciliği bileti alıp ziyaret edebileceklerdir.,https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM,2026-12-21
+goreme-open-air-museum,Göreme Open-Air Museum,museum,Central Anatolia,Cappadocia,38.640047,34.84538,,https://www.smallvoyage.com/destination/goreme-open-air-museum/,20,false,08:00,17:00,16:15,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık T.C. Kimlik numarasına sahip MüzeKart sahipleri geçiş haklarına ek olarak 200 TL bedel ile gece müzeciliği bileti alıp ziyaret edebileceklerdir.,https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM,2026-12-21
 grand-bazaar,Grand Bazaar,other,Marmara Region,Istanbul,41.0107,28.9681,Q505954,https://www.smallvoyage.com/destination/grand-bazaar/,,,,,,,,,,,,
 grand-mosque-of-bursa,Grand Mosque of Bursa,other,Marmara Region,Bursa,40.184,29.0618,,https://www.smallvoyage.com/destination/grand-mosque-of-bursa/,,,,,,,,,,,,
-gumusler-monastery,Gümüşler Monastery,other,Central Anatolia,Cappadocia,38.03,34.745,,https://www.smallvoyage.com/destination/gumusler-monastery/,,false,08:30,19:00,18:30,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=GMS02&DistId=MRK,2026-12-21
+gumusler-monastery,Gümüşler Monastery,other,Central Anatolia,Cappadocia,37.998344,34.772018,,https://www.smallvoyage.com/destination/gumusler-monastery/,,false,08:30,19:00,18:30,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=GMS02&DistId=MRK,2026-12-21
 hagia-sophia,Hagia Sophia,museum,Marmara Region,Istanbul,41.0086,28.9802,Q12506,https://www.smallvoyage.com/destination/hagia-sophia/,,,,,,,,,,,,
-hagia-sophia-trabzon,Hagia Sophia of Trabzon,other,Black Sea Region,Trabzon,41.003,39.689,,https://www.smallvoyage.com/destination/hagia-sophia-trabzon/,,,,,,,,,,,,
+hagia-sophia-trabzon,Hagia Sophia of Trabzon,other,Black Sea Region,Trabzon,41.003333,39.696111,,https://www.smallvoyage.com/destination/hagia-sophia-trabzon/,,,,,,,,,,,,
 halfeti,Halfeti,town,Southeastern Anatolia,Gaziantep,37.2453,37.8678,,https://www.smallvoyage.com/destination/halfeti/,,,,,,,,,,,,
-harput,Harput Castle,ancient_site,Eastern Anatolia,,38.707,39.254,,https://www.smallvoyage.com/destination/harput/,,true,08:00,19:00,18:30,Open every day,,true,true,ÜCRETSİZ - Durum : AÇIK,https://muze.gov.tr/muze-detay?SectionId=HPK01&DistId=MRK,2026-12-21
+harput,Harput Castle,ancient_site,Eastern Anatolia,,38.7034,39.2574,,https://www.smallvoyage.com/destination/harput/,,true,08:00,19:00,18:30,Open every day,,true,true,ÜCRETSİZ - Durum : AÇIK,https://muze.gov.tr/muze-detay?SectionId=HPK01&DistId=MRK,2026-12-21
 harran,Harran,ancient_site,Southeastern Anatolia,Şanlıurfa,36.8636,39.0325,,https://www.smallvoyage.com/destination/harran/,,true,08:30,17:30,17:00,Open every day,,true,false,Ücretsiz - Deprem Sebebi ile Ziyarete Kapalı,https://muze.gov.tr/muze-detay?SectionId=HAR01&DistId=MRK,2026-12-21
 hasan-pasha-han,Hasan Pasha Han,other,Southeastern Anatolia,Diyarbakır,37.9128,40.2363,,https://www.smallvoyage.com/destination/hasan-pasha-han/,,,,,,,,,,,,
 hattusa,Hattusa,ancient_site,Central Anatolia,,40.0197,34.6153,,https://www.smallvoyage.com/destination/hattusa/,3,false,08:00,17:30,17:00,Open every day,true,true,true,T.C. Vatandaşları için Müzekart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=BGO02&DistId=MRK,2026-12-21
@@ -71,29 +71,29 @@ karakus-tumulus,Karakuş Tumulus,ancient_site,Southeastern Anatolia,Mount Nemrut
 kars,Kars,city,Eastern Anatolia,,40.6167,43.0972,,https://www.smallvoyage.com/destination/kars/,,,,,,,,,,,,
 kas,Kaş,town,Mediterranean Region,,36.2018,29.6377,Q1004438,https://www.smallvoyage.com/destination/kas/,,,,,,,,,,,,
 kaymakli-underground-city,Kaymaklı Underground City,ancient_site,Central Anatolia,Cappadocia,38.4628,34.7511,Q118948370,https://www.smallvoyage.com/destination/kaymakli-underground-city/,13,false,08:00,17:00,16:15,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Durum: Ziyarete açıktır.,https://muze.gov.tr/muze-detay?SectionId=KYY01&DistId=KYY,2026-12-21
-keslik-monastery,Keşlik Monastery,other,Central Anatolia,Cappadocia,38.56,34.93,,https://www.smallvoyage.com/destination/keslik-monastery/,,,,,,,,,,,,
+keslik-monastery,Keşlik Monastery,other,Central Anatolia,Cappadocia,38.51442,34.942654,,https://www.smallvoyage.com/destination/keslik-monastery/,,,,,,,,,,,,
 kizilirmak,Kızılırmak (Red River),natural,Central Anatolia,Cappadocia,38.7185,34.8465,Q257785,https://www.smallvoyage.com/destination/kizilirmak/,,,,,,,,,,,,
 konya,Konya,city,Central Anatolia,,37.8746,32.4932,,https://www.smallvoyage.com/destination/konya/,,,,,,,,,,,,
 koza-han,Koza Han,other,Marmara Region,Bursa,40.1838,29.0627,,https://www.smallvoyage.com/destination/koza-han/,,,,,,,,,,,,
 kusadasi,Kuşadası,town,Aegean Region,,37.8579,27.261,Q211952,https://www.smallvoyage.com/destination/kusadasi/,,,,,,,,,,,,
-lagina,Lagina,ancient_site,Aegean Region,,37.379,28.056,,https://www.smallvoyage.com/destination/lagina/,,true,09:00,20:00,19:30,Open every day,,true,true,Ücretsiz - Açık,https://muze.gov.tr/muze-detay?SectionId=MLG01&DistId=MRK,2026-12-21
+lagina,Lagina,ancient_site,Aegean Region,,37.378611,28.039444,,https://www.smallvoyage.com/destination/lagina/,,true,09:00,20:00,19:30,Open every day,,true,true,Ücretsiz - Açık,https://muze.gov.tr/muze-detay?SectionId=MLG01&DistId=MRK,2026-12-21
 lake-van,Lake Van,natural,Eastern Anatolia,Van,38.6306,42.9206,Q126307,https://www.smallvoyage.com/destination/lake-van/,,,,,,,,,,,,
 laodicea,Laodicea,ancient_site,Aegean Region,Pamukkale,37.8361,29.1078,,https://www.smallvoyage.com/destination/laodicea/,12,false,08:00,17:30,17:00,Open every day,true,true,true,T.C. Vatandaşları için Müzekart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=DLO01&DistId=MRK,2026-12-21
 letoon,Letoon,ancient_site,Aegean Region,Fethiye,36.333,29.289,,https://www.smallvoyage.com/destination/letoon/,,false,08:30,18:00,17:30,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=LET02&DistId=MRK,2026-12-21
 love-valley,Love Valley,natural,Central Anatolia,Cappadocia,38.6595,34.8229,,https://www.smallvoyage.com/destination/love-valley/,,,,,,,,,,,,
 lycian-way,Lycian Way,natural,Aegean Region,Fethiye,,,Q1731039,https://www.smallvoyage.com/destination/lycian-way/,,,,,,,,,,,,
-manavgat-waterfall,Manavgat Waterfall,natural,Mediterranean Region,Antalya,36.804,31.451,,https://www.smallvoyage.com/destination/manavgat-waterfall/,,,,,,,,,,,,
+manavgat-waterfall,Manavgat Waterfall,natural,Mediterranean Region,Antalya,36.81328,31.45449,,https://www.smallvoyage.com/destination/manavgat-waterfall/,,,,,,,,,,,,
 mardin,Mardin,city,Southeastern Anatolia,,37.3126,40.7351,Q188022,https://www.smallvoyage.com/destination/mardin/,,,,,,,,,,,,
 mevlana-museum,Mevlana Museum,museum,Central Anatolia,Konya,37.870556,32.504722,Q902957,https://www.smallvoyage.com/destination/mevlana-museum/,,true,09:00,17:00,16:30,Open every day,,true,true,ÜCRETSİZ - Durum : AÇIK Not: Her Pazartesi  gişe açılış saati 10.00'dur.,https://muze.gov.tr/muze-detay?SectionId=MEV01&DistId=MEV,2026-12-21
-midyat,Midyat,town,Southeastern Anatolia,Mardin,37.4208,41.3375,,https://www.smallvoyage.com/destination/midyat/,,,,,,,,,,,,
+midyat,Midyat,town,Southeastern Anatolia,Mardin,37.4208,41.3375,Q743601,https://www.smallvoyage.com/destination/midyat/,,,,,,,,,,,,
 miletus,Miletus,ancient_site,Aegean Region,,37.5306,27.2781,,https://www.smallvoyage.com/destination/miletus/,3,false,08:30,17:30,17:00,Open every day,true,true,true,T.C. Vatandaşları için Müzekart Geçerlidir. Açık (Aynı bilet ile Milet Müzesi ziyaret edilebilir.),https://muze.gov.tr/muze-detay?SectionId=MLT01&DistId=MLT,2026-12-21
 mount-ararat,Mount Ararat,natural,Eastern Anatolia,,39.7016,44.2984,Q72303,https://www.smallvoyage.com/destination/mount-ararat/,,,,,,,,,,,,
 mount-nemrut,Mount Nemrut,ancient_site,Southeastern Anatolia,,37.9814,38.7392,Q207917,https://www.smallvoyage.com/destination/mount-nemrut/,10,false,05:30,16:50,16:50,Open every day,,true,false,Kapalı. Açılış ve kapanış saatleri gün doğumu ve gün batımına göre değişiklik gösterebilmektedir. Not: Hava Şartları nedeniyle kapalıdır.,https://muze.gov.tr/muze-detay?SectionId=ADN01&DistId=MRK,2026-12-21
-mustafapasa,Mustafapaşa,town,Central Anatolia,Cappadocia,38.577,34.898,,https://www.smallvoyage.com/destination/mustafapasa/,,,,,,,,,,,,
+mustafapasa,Mustafapaşa,town,Central Anatolia,Cappadocia,38.584194,34.896897,,https://www.smallvoyage.com/destination/mustafapasa/,,,,,,,,,,,,
 myra,Myra,ancient_site,Mediterranean Region,,36.2593,29.9853,,https://www.smallvoyage.com/destination/myra/,13,false,08:00,17:00,16:30,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=MYR01&DistId=MYR,2026-12-21
 oludeniz,Ölüdeniz,natural,Aegean Region,Fethiye,36.5498,29.115,,https://www.smallvoyage.com/destination/oludeniz/,,,,,,,,,,,,
 olympos,Olympos,ancient_site,Mediterranean Region,,36.397,30.473,,https://www.smallvoyage.com/destination/olympos/,10,false,08:00,17:00,16:30,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=OLY01&DistId=OLY,2026-12-21
-ortahisar-castle,Ortahisar Castle,ancient_site,Central Anatolia,Cappadocia,38.626,34.862,,https://www.smallvoyage.com/destination/ortahisar-castle/,,,,,,,,,,,,
+ortahisar-castle,Ortahisar Castle,ancient_site,Central Anatolia,Cappadocia,38.619935,34.864329,,https://www.smallvoyage.com/destination/ortahisar-castle/,,,,,,,,,,,,
 pamukkale,Pamukkale,natural,Aegean Region,,37.9203,29.1206,,https://www.smallvoyage.com/destination/pamukkale/,,,,,,,,,,,,
 pasabag,Paşabağ (Monks Valley),natural,Central Anatolia,Cappadocia,38.6705,34.8535,,https://www.smallvoyage.com/destination/pasabag/,,,,,,,,,,,,
 patara,Patara,ancient_site,Mediterranean Region,,36.26,29.315,,https://www.smallvoyage.com/destination/patara/,15,false,08:00,17:00,16:30,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Durum: Ziyarete açıktır.,https://muze.gov.tr/muze-detay?SectionId=PTR01&DistId=PTR,2026-12-21
@@ -116,8 +116,8 @@ sanliurfa,Şanlıurfa,city,Southeastern Anatolia,,37.1674,38.7955,Q133118,https:
 sardis,Sardis,ancient_site,Aegean Region,,38.4883,28.0403,,https://www.smallvoyage.com/destination/sardis/,3,false,08:00,17:00,16:45,Open every day,true,true,true,T.C. Vatandaşları için MüzeKart Geçerlidir. Açık,https://muze.gov.tr/muze-detay?SectionId=SAR02&DistId=MRK,2026-12-21
 selimiye-mosque,Selimiye Mosque,other,Marmara Region,Edirne,41.6781,26.5594,,https://www.smallvoyage.com/destination/selimiye-mosque/,,,,,,,,,,,,
 side,Side,town,Mediterranean Region,Antalya,36.7675,31.389,,https://www.smallvoyage.com/destination/side/,,,,,,,,,,,,
-sirince,Şirince,town,Aegean Region,İzmir,37.9489,27.4464,Q4116807,https://www.smallvoyage.com/destination/sirince/,,,,,,,,,,,,
-sobesos,Sobesos,ancient_site,Central Anatolia,Cappadocia,38.413,34.915,,https://www.smallvoyage.com/destination/sobesos/,,true,08:00,17:00,16:15,Open every day,,true,,Ücretsiz,https://muze.gov.tr/muze-detay?SectionId=SBS01&DistId=MRK,2026-12-21
+sirince,Şirince,town,Aegean Region,İzmir,37.941389,27.433056,Q4116807,https://www.smallvoyage.com/destination/sirince/,,,,,,,,,,,,
+sobesos,Sobesos,ancient_site,Central Anatolia,Cappadocia,38.4641,34.9661,,https://www.smallvoyage.com/destination/sobesos/,,true,08:00,17:00,16:15,Open every day,,true,,Ücretsiz,https://muze.gov.tr/muze-detay?SectionId=SBS01&DistId=MRK,2026-12-21
 soganli-valley,Soğanlı Valley,natural,Central Anatolia,Cappadocia,38.35,34.97,,https://www.smallvoyage.com/destination/soganli-valley/,,,,,,,,,,,,
 spice-bazaar,Spice Bazaar,other,Marmara Region,Istanbul,41.0166,28.9708,Q668641,https://www.smallvoyage.com/destination/spice-bazaar/,,,,,,,,,,,,
 st-paul-trail,St Paul Trail,natural,Mediterranean Region,Pisidian Antioch,,,,https://www.smallvoyage.com/destination/st-paul-trail/,,,,,,,,,,,,

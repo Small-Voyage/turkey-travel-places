@@ -2,7 +2,7 @@
   "name": "turkey-travel-places",
   "title": "Turkey travel places",
   "description": "Cities, towns, ancient sites, museums and natural sights in Turkey that travellers visit, with coordinates, region, Wikidata id and a page describing each one; for the sites the Ministry of Culture and Tourism runs, the entry fee, opening hours, MüzeKart and MuseumPass from muze.gov.tr.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "homepage": "https://www.smallvoyage.com/open-data/",
   "licenses": [
     {

@@ -14,11 +14,11 @@ The dataset is described at **[smallvoyage.com/open-data/](https://www.smallvoya
 | | |
 |---|---|
 | Places | 145 |
-| With a verified Wikidata id | 52 |
+| With a verified Wikidata id | 53 |
 | With visitor facts from muze.gov.tr | 50 (checked 2026-12-21) |
 | Formats | CSV, JSON, [Frictionless Data Package](https://datapackage.org) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Version | 2.0.0 (December 2026) |
+| Version | 2.0.1 (December 2026) |
 
 ## Files
 
@@ -73,7 +73,8 @@ cheapest = sorted((float(row["fee_eur"]), row["name"]) for row in rows if row["f
 ## Where the data comes from
 
 - **Names and coordinates** are those on the place pages of smallvoyage.com, written and checked by the Small Voyage
-  team. Each place has one English name, used the same way on every page.
+  team. Each place has one English name, used the same way on every page. Twelve coordinates were corrected from
+  Wikidata (CC0) in 2.0.1.
 - **Wikidata ids** were looked up in Wikidata's own search, one by one, and kept only after the label and description
   were read and matched to the place. Where the search returned two candidates, or none that clearly fitted, the
   column is empty rather than holding a guess.
