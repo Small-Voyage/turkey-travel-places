@@ -14,11 +14,11 @@ The dataset is described at **[smallvoyage.com/open-data/](https://www.smallvoya
 | | |
 |---|---|
 | Places | 145 |
-| With a verified Wikidata id | 53 |
+| With a verified Wikidata id | 117 |
 | With visitor facts from muze.gov.tr | 50 (checked 2026-12-21) |
 | Formats | CSV, JSON, [Frictionless Data Package](https://datapackage.org) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Version | 2.0.1 (December 2026) |
+| Version | 2.0.2 (December 2026) |
 
 ## Files
 
